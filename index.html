@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Builder - Professional Templates</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>CV Builder</h1>
+    <p>Create & Download Professional CVs Instantly</p>
+  </header>
+
+  <main>
+    <!-- Form Section -->
+    <section class="form-container">
+      <form id="cvForm">
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="John Doe" required>
+
+        <label>Job Title</label>
+        <input type="text" id="title" placeholder="Software Engineer" required>
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="john@example.com" required>
+
+        <label>Phone</label>
+        <input type="text" id="phone" placeholder="+91 9876543210" required>
+
+        <label>Profile Summary</label>
+        <textarea id="summary" placeholder="Brief summary about yourself"></textarea>
+
+        <label>Skills (comma separated)</label>
+        <textarea id="skills" placeholder="HTML, CSS, JavaScript"></textarea>
+
+        <label>Experience</label>
+        <textarea id="experience" placeholder="Your work experience"></textarea>
+
+        <label>Education</label>
+        <textarea id="education" placeholder="Your education"></textarea>
+
+        <label>Upload Profile Image</label>
+        <input type="file" id="imageUpload" accept="image/*">
+
+        <label>Choose Template</label>
+        <div class="template-thumbnails">
+          <label><input type="radio" name="template" value="template1" checked><span>Template 1</span></label>
+          <label><input type="radio" name="template" value="template2"><span>Template 2</span></label>
+          <label><input type="radio" name="template" value="template3"><span>Template 3</span></label>
+          <label><input type="radio" name="template" value="template4"><span>Template 4</span></label>
+          <label><input type="radio" name="template" value="template5"><span>Template 5</span></label>
+          <label><input type="radio" name="template" value="template6"><span>Template 6</span></label>
+          <label><input type="radio" name="template" value="template7"><span>Template 7</span></label>
+          <label><input type="radio" name="template" value="template8"><span>Template 8</span></label>
+          <label><input type="radio" name="template" value="template9"><span>Template 9</span></label>
+          <label><input type="radio" name="template" value="template10"><span>Template 10</span></label>
+        </div>
+
+        <button type="button" id="previewBtn">Preview CV</button>
+      </form>
+    </section>
+
+    <!-- Preview Section -->
+    <section class="preview-container">
+      <h2>CV Preview</h2>
+      <div id="cvOutput" class="cv template1">
+        <p>Fill the form and click "Preview CV".</p>
+      </div>
+      <button id="downloadBtn" style="display:none;">Download PDF</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
